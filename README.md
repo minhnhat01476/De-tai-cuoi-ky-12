@@ -1,2 +1,2 @@
-Code nằm chung postlist và form1
-code UI chưa hoạt động dc do chưa có UI
+Code nằm chung postlist và form1.
+Code UI chưa hoạt động dc do chưa có UI
